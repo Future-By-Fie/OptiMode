@@ -45,6 +45,9 @@ The demo does not measure contribution value, prevent fraud, distribute money, p
 ## Engineering approach
 `src/credits.mjs` contains the small, testable calculation model. `src/main.mjs` renders the interactive demo. No secrets or external services are required. The workflow in `.github/workflows/quality.yml` runs tests and a production build.
 
+## Developer handoff
+See the [Developer Overview](docs/DEVELOPER_OVERVIEW.md) for the product opportunity, implementation, current limitations, proposed development path and collaboration boundaries.
+
 ## Future decisions
 - Define precisely what counts as an eligible contribution and who funds credits.
 - Define whether credits are non-transferable points, redeemable rewards or monetary value.
